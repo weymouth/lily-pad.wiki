@@ -38,7 +38,7 @@ However, soon enough you will probably want to do something which isn't coded up
 
 Great! This is an active and growing project and we love seeing how people are using it. And as you contribute, don't worry too much about making a mistake or putting up ugly code. We can always fix/clean it. Even better, we can suggest how you can fix/clean it yourself. 
 
-IF YOU HAVE PROBLEMS with LilyPad, go to the [google group](https://groups.google.com/group/lily-pad) and ask a question!
+If you have problems with LilyPad, go to the [google group](https://groups.google.com/group/lily-pad) and ask a question!
 
 If you have never contributed to a github repository, look through this [introduction page](https://guides.github.com/activities/forking/).
 
