@@ -1,4 +1,4 @@
-# Understanding non-dimensional equations and parameters
+# ![LilyPad](http://weymouth.github.io/img/lily.png) Understanding non-dimensional equations and parameters
 
 ### Introduction
 
