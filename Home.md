@@ -18,16 +18,16 @@ The code is written in Processing and uses Git for version control. Before worki
 
 Now you can download the Lily Pad program.  You can use the buttons to the right to [fork](https://guides.github.com/activities/forking/) the Lily Pad project, making a clone of it in your own github account, or just download the Lily Pad source as a zipfile. Alternatively, open a command terminal and type
 
-`$ git clone https://github.com/weymouth/lily-pad LilyPad`
+`$ git clone https://github.com/weymouth/lily-pad`
 
-Note that this names the directory `LilyPad`. If you use one of the other methods, you may need to rename the directory - a Processing quirk. 
+Now navigate to the `lily-pad\LilyPad` folder and open `LilyPad.pde` with Processing.
 
 That's it! You're ready to run.
 
 
 ### Running
 
-Open the code in Processing and click the _play_ button. The default set-up (a cylinder in a free stream) will run automatically. You can drag the cylinder around in the default set-up as well. 
+Once the source is opened in Processing, click the _play_ button. The default set-up (a cylinder in a free stream) will run automatically. You can drag the cylinder around in the default set-up as well. 
 
 The main Processing file is `LilyPad.pde` and this file controls what happens when you click play. Each of the files in the `LilyPad` folder has an example code section commented out at the top. By replacing the contents of the `LilyPad.pde` file with these example code sections you can run a wide variety of simulations and explore the types of geometries, flow conditions, and visualizations available.
 
