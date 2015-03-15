@@ -1,4 +1,4 @@
-#Philosophy, code, and algorithms in Lily Pad
+# ![LilyPad](http://weymouth.github.io/img/lily.png)  Philosophy, code, and algorithms in Lily Pad
 
 ## Introduction 
 
