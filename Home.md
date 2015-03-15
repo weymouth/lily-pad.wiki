@@ -1,6 +1,4 @@
-# Getting started with Lily Pad
-
-![LilyPad](http://weymouth.github.io/img/lily.png)
+# ![LilyPad](http://weymouth.github.io/img/lily.png) Getting started with Lily Pad
 
 ### Introduction
 
