@@ -2,15 +2,15 @@
 
 ### Introduction
 
-This wiki is intended to help users get started with the code. If you are interested in the code and want to keep up to date, please "watch" or "fork" the prject, and join the [google group](https://groups.google.com/group/lily-pad). If you think there is an additional step missing from this wiki, please add it.
+This wiki is intended to help users get started with the code. If you are interested in the code and want to keep up to date, please "watch" or "fork" the project. If you think there is an additional step missing from this wiki, please add it.
 
 Further documentation includes
-* Numerical methods
-* Non-dimensionalization
+* [Numerical methods](https://github.com/weymouth/lily-pad/wiki/documentation)
+* [Non-dimensionalization](https://github.com/weymouth/lily-pad/wiki/non-dimensional)
 
 ### Getting Started
 
-The code is written in Processing and uses Git for version control. Before working with Lily Pad you will need to get these two programs (both of these are cross platform, so get the flavor you need) :
+The code is written in Processing and uses Git for version control. Before working with Lily Pad you will need to get these two programs (both of these are cross platform, so get the flavour you need).
  * Get a copy of [Processing](http://processing.org/). They have an excellent [wiki](http://wiki.processing.org/).
  * Get a copy of [Git](http://git-scm.com/). There are many nice git [introductions](http://git-scm.com/documentation).
 
@@ -36,9 +36,11 @@ However, soon enough you will probably want to do something which isn't coded up
 
 Great! This is an active and growing project and we love seeing how people are using it. And as you contribute, don't worry too much about making a mistake or putting up ugly code. We can always fix/clean it. Even better, we can suggest how you can fix/clean it yourself. 
 
-If you have problems with LilyPad, go to the [google group](https://groups.google.com/group/lily-pad) and ask a question!
-
 If you have never contributed to a github repository, look through this [introduction page](https://guides.github.com/activities/forking/).
+
+### Issues
+
+As you start developing your own tests with LilyPad, you'll certainly run into a few walls. Try to write a [minimum working example](http://stackoverflow.com/help/mcve). In most cases, simply boiling a problem down to the bare minimum will help you figure it out yourself. If that doesn't work, [raise an issue](https://help.github.com/articles/creating-an-issue/) including your example and we'll try to help.
 
 
 ### Best practises
