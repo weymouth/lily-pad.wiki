@@ -46,7 +46,7 @@ As you start developing your own tests with LilyPad, you'll certainly run into a
 ### Best practises
 
 The basic guideline is to add code which is general and friendly enough to be useful for other users. This means: 
-  * Creating and pushing test case files (such as `AudreyTest.pde`) is especially useful since it gives everyone a chance to run and play with a new test case out-of-the-box!
+  * Creating and pushing test case files (such as `BlindFish.pde`) is especially useful since it gives everyone a chance to run and play with a new test case out-of-the-box!
   * Let users run your code through *high-level* interfaces, and only dig down into the guts of the methods if they choose.
   * Reuse as much existing code as possible. i.e. add a new capability by making a new class which *extends* a current class.
   * If you change low level routines, do so in a way which does not break compatibility. i.e. trigger your change with an *optional* argument.
